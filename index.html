@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile-Friendly To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>My To-Do List</h1>
+        <div class="input-group">
+            <input type="text" id="taskInput" placeholder="New task...">
+            <button onclick="addTask()">Add Task</button>
+        </div>
+        <ul id="taskList">
+            </ul>
+    </div>
+    <script src="script.js"></script>
+    <div id="popupOverlay">
+    <div id="popupBox">
+        <h2>🎉 Congratulations! 🎉</h2>
+        <p>You have completed all your tasks for today!</p>
+        <div class="popup-buttons">
+            <button onclick="closePopup()">Cancel</button>
+            <button class="reset-btn" onclick="resetList()">Reset List</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+</body>
+</html>

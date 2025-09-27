@@ -1,0 +1,176 @@
+/* --- Global & Container Styles (Mobile-Friendly) --- */
+body {
+    font-family: sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px; /* Added padding for smaller screens */
+    margin: 0;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    width: 100%; /* Full width on smaller screens */
+    max-width: 450px; /* Maximum width on larger screens */
+}
+
+/* --- Input Group Styles (Ensures input and button stay together) --- */
+.input-group {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+#taskInput {
+    padding: 10px;
+    flex-grow: 1; /* Allows input to take up maximum available space */
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #5cb85c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    white-space: nowrap; /* Prevents "Add Task" from wrapping */
+}
+
+/* --- Task List Item Styles --- */
+#taskList {
+    list-style: none;
+    padding: 0;
+}
+
+#taskList li {
+    background: #ffffff;
+    border: 1px solid #ddd;
+    margin-bottom: 10px;
+    padding: 12px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: all 0.3s;
+}
+
+.task-content {
+    display: flex;
+    align-items: center;
+    flex-grow: 1;
+}
+
+.task-text {
+    margin-left: 10px;
+    font-size: 16px;
+    word-break: break-word; /* Ensures long tasks wrap */
+}
+
+/* --- Checkbox and Completed Styles --- */
+input[type="checkbox"] {
+    /* Style the checkbox appearance */
+    appearance: none;
+    -webkit-appearance: none;
+    height: 20px;
+    width: 20px;
+    border: 2px solid #5cb85c;
+    border-radius: 4px;
+    cursor: pointer;
+    position: relative;
+    outline: none;
+}
+
+input[type="checkbox"]:checked {
+    background-color: #5cb85c; /* Green background when checked */
+    border-color: #5cb85c;
+}
+
+input[type="checkbox"]:checked::after {
+    /* Create the green tick mark */
+    content: '✔';
+    color: white;
+    font-size: 14px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.completed .task-text {
+    text-decoration: line-through;
+    color: #999;
+}
+
+/* --- Delete Button Styles --- */
+.delete-btn {
+    background: #d9534f;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 10px;
+    font-size: 14px;
+}
+/* --- POPUP/MODAL STYLES --- */
+
+#popupOverlay {
+    /* Full screen overlay to dim the background */
+    display: none; /* Initially hidden */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 1000; /* Ensures it sits on top of everything */
+}
+
+#popupBox {
+    /* The main popup box */
+    background: white;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    max-width: 300px;
+    width: 90%;
+}
+
+#popupBox h2 {
+    color: #5cb85c;
+    margin-top: 0;
+}
+
+.popup-buttons {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.popup-buttons button {
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 45%;
+}
+
+.popup-buttons .reset-btn {
+    background-color: #f0ad4e; /* A nice color for the reset action */
+}
+
+.popup-buttons button:first-child {
+    background-color: #aaa; /* Cancel button */
+}
